@@ -225,6 +225,8 @@ export default function Home() {
         markdown={loop.markdown}
         onDownload={loop.downloadMarkdown}
         onNewMeeting={loop.newMeeting}
+        sharing={loop.sharing}
+        onShareTab={loop.shareTab}
         statusLine={dot.title}
         statusError={status.kind === "error"}
         activityLines={[
